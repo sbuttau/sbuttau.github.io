@@ -1,14 +1,8 @@
 name: Render a CV
+# Disabled on push: the CV PDF is uploaded by hand, and this job would commit a
+# generated PDF to main. RenderCV also rejects cv.label and cv.image, which the
+# website CV uses. Run it manually from the Actions tab if needed.
 on:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "_data/cv.yml"
-      - "assets/rendercv/design.yaml"
-      - "assets/rendercv/locale.yaml"
-      - "assets/rendercv/settings.yaml"
   workflow_call:
   workflow_dispatch:
 permissions:

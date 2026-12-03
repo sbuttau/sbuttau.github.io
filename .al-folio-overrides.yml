@@ -7,11 +7,11 @@ overrides:
     upstream_path: lib/assets/al_search/js/shortcut-key.js
     upstream_sha256: 04457d815ebd9df3ec1e7c77cb84eb60126ce9370138e96fde14fb911ec3683b
     local_sha256: 93632681ceecc090ca4d4abdef6283e1ec779ef43ece40a4ef5edb3c8c984054
-    acknowledged_at: '2026-12-03'
+    acknowledged_at: "2026-12-03"
   assets/css/al-folio-cv.css:
     owner: al_folio_cv
     gem_version: 1.0.2
     upstream_path: assets/css/al-folio-cv.css
     upstream_sha256: fda7b3abaff31b11664eea670ec0a9358a29cde9b4471e504423e2f4093471d3
-    local_sha256: ed8915e01dc727b9438a7a835e0ea9e5d5a6b046627b26a36f431c671b9d3e61
-    acknowledged_at: '2026-12-03'
+    local_sha256: a056953b4c857e62cc8366d042884352bf52f98a6472125a2142f4121ca048f5
+    acknowledged_at: "2026-12-03"

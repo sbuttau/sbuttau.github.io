@@ -98,15 +98,13 @@ cv:
       - bullet: "[VISMAC 2026 Summer School](https://vismac2026.github.io/), Siena, 2026"
 
     Awards and Service:
-      # first entry of each year: label = year; further entries of the same year: bullet (rendered as a timeline in assets/css/al-folio-cv.css)
-      - label: "2026"
-        details: 'Best Poster Award, VISMAC 2026 Summer School, for "Probing 3D Representations for Semantic Segmentation and Language Grounding"'
+      # all entries are bullets (RenderCV needs one entry type per section);
+      # a bullet starting with a bold year opens a new year on the timeline (see assets/css/al-folio-cv.css)
+      - bullet: '**2026** Best Poster Award, VISMAC 2026 Summer School, for "Probing 3D Representations for Semantic Segmentation and Language Grounding"'
       - bullet: "Reviewer, HEAI Workshop @ IROS 2026"
       - bullet: "Volunteer, ICANN 2026"
-      - label: "2024"
-        details: "Company Exhibitor, EVS booth, ECCV 2024"
-      - label: "2022"
-        details: "Volunteer, IEEE WCCI 2022"
+      - bullet: "**2024** Company Exhibitor, EVS booth, ECCV 2024"
+      - bullet: "**2022** Volunteer, IEEE WCCI 2022"
 
     Publications:
       - title: "Deep learning-based pipelines for Alzheimer's disease diagnosis: A comparative study and a novel deep-ensemble method"
