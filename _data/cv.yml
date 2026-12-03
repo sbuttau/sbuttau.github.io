@@ -4,12 +4,6 @@ cv:
   email: sara.buttau@phd.unipd.it
   location: Padua, Italy
   image: ""
-  summary: >-
-    Computer Vision PhD student at the University of Padua with an MSc in Computer Science. Experienced in developing deep learning models for
-    real-world applications, including 2D and 3D human monitoring, visual phrase grounding and medical imaging. Currently, I am part of the
-    Visual Intelligence and Machine Perception Group, supervised by Professor Lamberto Ballan, exploring 3D visual-language tasks for 3D scene
-    understanding.
-
   social_networks:
     - network: GitHub
       username: sbuttau
@@ -56,6 +50,16 @@ cv:
           - "Thesis: *Diagnosis of Alzheimer's disease: a transfer learning method*"
 
     Experience:
+      - company: Visual Intelligence and Machine Perception Group (VIMP), University of Padua
+        position: PhD Researcher
+        location: Padua, Italy
+        start_date: 2025-11
+        end_date: present
+        highlights:
+          - Analyzing the internal representations of 3D visual grounding models (CLIP-style text encoder and DINO-based visual backbone), with a focus on attention sinks and massive activations
+          - Probing 2D and 3D foundation encoders for semantic segmentation and language grounding
+          - Co-developing a 3D benchmark for evaluating VLMs' spatial reasoning skills
+
       - company: EVS Embedded Vision Systems Srl, University of Verona
         position: Research Assistant
         location: Verona, Italy
@@ -65,7 +69,7 @@ cv:
         highlights:
           - Conducted quantization, optimization strategies and latency assessments to maximize performance within embedded environments
           - Communicated findings to clients and offered recommendations for future research directions
-          - Represented the company at its industry exhibition booth at ECCV 2024 (Milan)
+          - Represented the company at its industry exhibition booth at ECCV 2024
 
       - company: Visual Intelligence and Machine Perception Group (VIMP), University of Padua
         position: Research Intern
@@ -93,15 +97,16 @@ cv:
       - bullet: "[FoMo 2026 – ELLIS Winter School on Foundation Models](https://ivi.fnwi.uva.nl/ellis/events/winter-school-on-foundation-models-fomo-2026-registration-opens-on-14-november-2025/), Amsterdam, 2026"
       - bullet: "[VISMAC 2026 Summer School](https://vismac2026.github.io/), Siena, 2026"
 
-    Third Mission:
-      - bullet: "Volunteer at ICANN 2026, Padua, 14–17 July 2026"
-      - bullet: "Volunteer at IEEE WCCI 2022, Padua, 18–23 July 2022"
-
-    Awards:
-      - title: Best Poster Award
-        date: 2026-09
-        awarder: VISMAC 2026 (Siena)
-        summary: "Probing 3D Representations for Semantic Segmentation and Language Grounding"
+    Awards and Service:
+      # first entry of each year: label = year; further entries of the same year: bullet (rendered as a timeline in assets/css/al-folio-cv.css)
+      - label: "2026"
+        details: 'Best Poster Award, VISMAC 2026 Summer School, for "Probing 3D Representations for Semantic Segmentation and Language Grounding"'
+      - bullet: "Reviewer, HEAI Workshop @ IROS 2026"
+      - bullet: "Volunteer, ICANN 2026"
+      - label: "2024"
+        details: "Company Exhibitor, EVS booth, ECCV 2024"
+      - label: "2022"
+        details: "Volunteer, IEEE WCCI 2022"
 
     Publications:
       - title: "Deep learning-based pipelines for Alzheimer's disease diagnosis: A comparative study and a novel deep-ensemble method"
@@ -109,8 +114,8 @@ cv:
           - Andrea Loddo
           - Sara Buttau
           - Cecilia Di Ruberto
-        publisher: Computers in Biology and Medicine, 141, 105032
-        releaseDate: 2022
+        publisher: Computers in Biology and Medicine, 141, 105032, 2022
+        summary: "A. Loddo, **S. Buttau**, C. Di Ruberto"
         url: https://doi.org/10.1016/j.compbiomed.2021.105032
 
     Skills:

@@ -54,6 +54,9 @@ latest_posts:
   <div class="contact-icons">{% social_links %}</div>
 </div>
 
-I'm Sara, a PhD student at the University of Padua, Department of Mathematics. I'm part of the [Visual Intelligence and Machine Perception (VIMP)](http://vimp.math.unipd.it/)  group, supervised by [Prof. Lamberto Ballan](https://www.lambertoballan.net/). My research lies at the intersection of **3D computer vision** and **natural language**, with a focus on **3D visual grounding**. I am particularly interested in understanding how these models work internally, and how different visual representations affect grounding.
+I am a computer vision PhD student in Brain, Mind and Computer Science at the University of Padova, in the [Visual Intelligence and Machine Perception (VIMP)](http://vimp.math.unipd.it/) group at the Department of Mathematics, supervised by [Prof. Lamberto Ballan](https://www.lambertoballan.net/).
 
-I also have research experience in **medical imaging**, **3D human pose estimation** and **mesh recovery**, and **3D occupancy prediction**.
+My research explores **3D language-guided perception**, with a focus on **3D visual grounding**. I study the internal representations of vision-language models: what text and 3D encoders capture, and how this shapes grounding performance.
+Before my PhD, I worked on **medical imaging**, **2D visual grounding**, **2D and 3D human monitoring**, and **3D occupancy prediction**.
+
+I'm also a language geek, and when I'm not working, I'm probably at ballet class.
